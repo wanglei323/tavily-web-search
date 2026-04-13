@@ -1,0 +1,14 @@
+{
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "6807c4bb3089efef551a069c34e815ef28b2ee977df7f36a5f5235fb6c56399d",
+      "bytes": 2248
+    },
+    {
+      "path": "scripts/web_search.py",
+      "sha256": "218a0cdc9060a6cdecfd8d982770ea18bb83fbf3586c43e17feec6f4b1a03e00",
+      "bytes": 6178
+    }
+  ]
+}
